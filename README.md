@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.1.2` (2026-10-16)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-01
 - **Assets in release**: 30
 
 ## Popularity
 
-- **Stars**: 12,328 · **Forks**: 968 · **Open issues**: 4,115 · **Contributors**: 281
+- **Stars**: 12,330 · **Forks**: 968 · **Open issues**: 4,115 · **Contributors**: 281
 
 ## Totals (cumulative)
 
-- **Releases**: 92 · **Merged PRs**: 2067 · **Open PRs**: 13 · **Closed issues**: 3860 · **Open issues**: 255 · **Commits**: 19106
+- **Releases**: 92 · **Merged PRs**: 2067 · **Open PRs**: 14 · **Closed issues**: 3860 · **Open issues**: 255 · **Commits**: 19107
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 23 | 1 | 7 | 5 | 67 |
-| last60d | 2026-10-01 | 1 | 48 | 4 | 16 | 8 | 143 |
-| 90d | 2026-09-01 | 1 | 83 | 5 | 30 | 16 | 236 |
-| last180d | 2026-06-03 | 3 | 156 | 7 | 73 | 29 | 543 |
-| 360d | 2025-12-05 | 7 | 339 | 9 | 233 | 54 | 1793 |
-| last720d | 2024-12-10 | 16 | 732 | 13 | 647 | 122 | 4031 |
+| 30d | 2026-11-01 | 0 | 22 | 2 | 7 | 5 | 68 |
+| last60d | 2026-10-02 | 1 | 47 | 5 | 16 | 8 | 144 |
+| 90d | 2026-09-02 | 1 | 81 | 6 | 28 | 16 | 237 |
+| last180d | 2026-06-04 | 3 | 155 | 8 | 73 | 29 | 544 |
+| 360d | 2025-12-06 | 7 | 336 | 10 | 233 | 54 | 1794 |
+| last720d | 2024-12-11 | 16 | 731 | 14 | 646 | 121 | 4031 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for xmake lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:59:40Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:59:20Z._
