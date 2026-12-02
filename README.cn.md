@@ -42,63 +42,55 @@ x install xmake
 
 ## 发布
 
-- **最新版本**: `v3.1.2` (2026-10-16)
-- **最近提交**: 2026-12-01
-- **Release 含资产**: 30 个
+- **最新版本**: `v3.1.3` (2026-12-02)
+- **最近提交**: 2026-12-02
+- **Release 含资产**: 22 个
 
 ## 流行度
 
-- **Star**: 12,330 · **Fork**: 968 · **开放 issue**: 4,115 · **贡献者**: 281
+- **Star**: 12,337 · **Fork**: 968 · **开放 issue**: 4,115 · **贡献者**: 281
 
 ## 累计统计
 
-- **发布数**: 92 · **已合并 PR**: 2067 · **开放 PR**: 14 · **已关闭 issue**: 3860 · **开放 issue**: 255 · **提交数**: 19107
+- **发布数**: 93 · **已合并 PR**: 2067 · **开放 PR**: 15 · **已关闭 issue**: 3860 · **开放 issue**: 255 · **提交数**: 19109
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 22 | 2 | 7 | 5 | 68 |
-| last60d | 2026-10-02 | 1 | 47 | 5 | 16 | 8 | 144 |
-| 90d | 2026-09-02 | 1 | 81 | 6 | 28 | 16 | 237 |
-| last180d | 2026-06-04 | 3 | 155 | 8 | 73 | 29 | 544 |
-| 360d | 2025-12-06 | 7 | 336 | 10 | 233 | 54 | 1794 |
-| last720d | 2024-12-11 | 16 | 731 | 14 | 646 | 121 | 4031 |
+| 30d | 2026-11-02 | 1 | 21 | 3 | 7 | 5 | 70 |
+| last60d | 2026-10-03 | 2 | 47 | 6 | 16 | 8 | 146 |
+| 90d | 2026-09-03 | 2 | 81 | 7 | 28 | 16 | 239 |
+| last180d | 2026-06-05 | 4 | 153 | 8 | 72 | 29 | 546 |
+| 360d | 2025-12-07 | 8 | 334 | 11 | 233 | 54 | 1796 |
+| last720d | 2024-12-12 | 17 | 730 | 15 | 646 | 120 | 4031 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [xmake-bundle-v3.1.2.arm64.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-bundle-v3.1.2.arm64.exe) | 3.1 MiB | `other` |
-| [xmake-bundle-v3.1.2.cosmocc](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-bundle-v3.1.2.cosmocc) | 6.7 MiB | `other` |
-| [xmake-bundle-v3.1.2.linux.x86_64](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-bundle-v3.1.2.linux.x86_64) | 2.7 MiB | `native/linux/x64` |
-| [xmake-bundle-v3.1.2.macos.arm64](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-bundle-v3.1.2.macos.arm64) | 2.5 MiB | `native/darwin/arm64` |
-| [xmake-bundle-v3.1.2.macos.x86_64](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-bundle-v3.1.2.macos.x86_64) | 2.5 MiB | `native/darwin/x64` |
-| [xmake-bundle-v3.1.2.win32.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-bundle-v3.1.2.win32.exe) | 2.9 MiB | `native/win/x64` |
-| [xmake-bundle-v3.1.2.win64.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-bundle-v3.1.2.win64.exe) | 3.1 MiB | `native/win/x64` |
-| [xmake-dev.arm64.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-dev.arm64.exe) | 3.5 MiB | `other` |
-| [xmake-dev.win32.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-dev.win32.exe) | 2.1 MiB | `native/win/x64` |
-| [xmake-dev.win64.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-dev.win64.exe) | 3.9 MiB | `native/win/x64` |
-| [xmake-master.arm64.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-master.arm64.exe) | 3.5 MiB | `other` |
-| [xmake-master.arm64.zip](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-master.arm64.zip) | 5.7 MiB | `other` |
-| [xmake-master.tar.gz](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-master.tar.gz) | 3.2 MiB | `native/unknown` |
-| [xmake-master.win32.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-master.win32.exe) | 2.1 MiB | `native/win/x64` |
-| [xmake-master.win32.zip](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-master.win32.zip) | 3.8 MiB | `native/win/x64` |
-| [xmake-master.win64.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-master.win64.exe) | 3.9 MiB | `native/win/x64` |
-| [xmake-master.win64.zip](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-master.win64.zip) | 5.9 MiB | `native/win/x64` |
-| [xmake-master.zip](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-master.zip) | 5.9 MiB | `other` |
-| [xmake-v3.1.2.arm64.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-v3.1.2.arm64.exe) | 3.5 MiB | `other` |
-| [xmake-v3.1.2.arm64.sha256](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-v3.1.2.arm64.sha256) | 76 B | `other` |
-| [xmake-v3.1.2.arm64.zip](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-v3.1.2.arm64.zip) | 5.7 MiB | `other` |
-| [xmake-v3.1.2.gz.run](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-v3.1.2.gz.run) | 3.2 MiB | `other` |
-| [xmake-v3.1.2.tar.gz](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-v3.1.2.tar.gz) | 3.2 MiB | `native/unknown` |
-| [xmake-v3.1.2.win32.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-v3.1.2.win32.exe) | 2.1 MiB | `native/win/x64` |
-| [xmake-v3.1.2.win32.sha256](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-v3.1.2.win32.sha256) | 76 B | `native/win/x64` |
-| [xmake-v3.1.2.win32.zip](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-v3.1.2.win32.zip) | 3.8 MiB | `native/win/x64` |
-| [xmake-v3.1.2.win64.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-v3.1.2.win64.exe) | 3.9 MiB | `native/win/x64` |
-| [xmake-v3.1.2.win64.sha256](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-v3.1.2.win64.sha256) | 76 B | `native/win/x64` |
-| [xmake-v3.1.2.win64.zip](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-v3.1.2.win64.zip) | 5.9 MiB | `native/win/x64` |
-| [xmake-v3.1.2.zip](https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-v3.1.2.zip) | 5.8 MiB | `other` |
+| [xmake-bundle-v3.1.3.arm64.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-bundle-v3.1.3.arm64.exe) | 3.1 MiB | `other` |
+| [xmake-bundle-v3.1.3.cosmocc](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-bundle-v3.1.3.cosmocc) | 6.8 MiB | `other` |
+| [xmake-bundle-v3.1.3.linux.x86_64](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-bundle-v3.1.3.linux.x86_64) | 2.7 MiB | `native/linux/x64` |
+| [xmake-bundle-v3.1.3.macos.arm64](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-bundle-v3.1.3.macos.arm64) | 2.5 MiB | `native/darwin/arm64` |
+| [xmake-bundle-v3.1.3.macos.x86_64](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-bundle-v3.1.3.macos.x86_64) | 2.5 MiB | `native/darwin/x64` |
+| [xmake-bundle-v3.1.3.win32.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-bundle-v3.1.3.win32.exe) | 2.9 MiB | `native/win/x64` |
+| [xmake-bundle-v3.1.3.win64.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-bundle-v3.1.3.win64.exe) | 3.1 MiB | `native/win/x64` |
+| [xmake-dev.arm64.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-dev.arm64.exe) | 3.5 MiB | `other` |
+| [xmake-dev.win32.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-dev.win32.exe) | 2.1 MiB | `native/win/x64` |
+| [xmake-dev.win64.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-dev.win64.exe) | 3.9 MiB | `native/win/x64` |
+| [xmake-v3.1.3.arm64.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-v3.1.3.arm64.exe) | 3.5 MiB | `other` |
+| [xmake-v3.1.3.arm64.sha256](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-v3.1.3.arm64.sha256) | 76 B | `other` |
+| [xmake-v3.1.3.arm64.zip](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-v3.1.3.arm64.zip) | 5.7 MiB | `other` |
+| [xmake-v3.1.3.gz.run](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-v3.1.3.gz.run) | 3.2 MiB | `other` |
+| [xmake-v3.1.3.tar.gz](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-v3.1.3.tar.gz) | 3.2 MiB | `native/unknown` |
+| [xmake-v3.1.3.win32.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-v3.1.3.win32.exe) | 2.1 MiB | `native/win/x64` |
+| [xmake-v3.1.3.win32.sha256](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-v3.1.3.win32.sha256) | 76 B | `native/win/x64` |
+| [xmake-v3.1.3.win32.zip](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-v3.1.3.win32.zip) | 3.8 MiB | `native/win/x64` |
+| [xmake-v3.1.3.win64.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-v3.1.3.win64.exe) | 3.9 MiB | `native/win/x64` |
+| [xmake-v3.1.3.win64.sha256](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-v3.1.3.win64.sha256) | 76 B | `native/win/x64` |
+| [xmake-v3.1.3.win64.zip](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-v3.1.3.win64.zip) | 5.9 MiB | `native/win/x64` |
+| [xmake-v3.1.3.zip](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-v3.1.3.zip) | 5.9 MiB | `other` |
 
 ## 改进这些数据
 
@@ -109,4 +101,4 @@ xmake 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T18:59:22Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T22:18:48Z._
