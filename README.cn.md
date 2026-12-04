@@ -44,11 +44,11 @@ x install xmake
 
 - **最新版本**: `v3.1.3` (2026-12-02)
 - **最近提交**: 2026-12-02
-- **Release 含资产**: 22 个
+- **Release 含资产**: 30 个
 
 ## 流行度
 
-- **Star**: 12,337 · **Fork**: 968 · **开放 issue**: 4,115 · **贡献者**: 281
+- **Star**: 12,338 · **Fork**: 968 · **开放 issue**: 4,115 · **贡献者**: 281
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install xmake
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 21 | 3 | 7 | 5 | 70 |
-| last60d | 2026-10-03 | 2 | 47 | 6 | 16 | 8 | 146 |
-| 90d | 2026-09-03 | 2 | 81 | 7 | 28 | 16 | 239 |
-| last180d | 2026-06-05 | 4 | 153 | 8 | 72 | 29 | 546 |
-| 360d | 2025-12-07 | 8 | 334 | 11 | 233 | 54 | 1796 |
-| last720d | 2024-12-12 | 17 | 730 | 15 | 646 | 120 | 4031 |
+| 30d | 2026-11-04 | 1 | 21 | 3 | 7 | 5 | 70 |
+| last60d | 2026-10-05 | 2 | 45 | 6 | 16 | 7 | 146 |
+| 90d | 2026-09-05 | 2 | 79 | 7 | 28 | 16 | 239 |
+| last180d | 2026-06-07 | 4 | 153 | 8 | 70 | 29 | 546 |
+| 360d | 2025-12-09 | 8 | 332 | 11 | 229 | 54 | 1796 |
+| last720d | 2024-12-14 | 17 | 728 | 15 | 645 | 118 | 4020 |
 
 ## Release 资产
 
@@ -79,6 +79,14 @@ x install xmake
 | [xmake-dev.arm64.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-dev.arm64.exe) | 3.5 MiB | `other` |
 | [xmake-dev.win32.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-dev.win32.exe) | 2.1 MiB | `native/win/x64` |
 | [xmake-dev.win64.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-dev.win64.exe) | 3.9 MiB | `native/win/x64` |
+| [xmake-master.arm64.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-master.arm64.exe) | 3.5 MiB | `other` |
+| [xmake-master.arm64.zip](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-master.arm64.zip) | 5.7 MiB | `other` |
+| [xmake-master.tar.gz](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-master.tar.gz) | 3.2 MiB | `native/unknown` |
+| [xmake-master.win32.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-master.win32.exe) | 2.1 MiB | `native/win/x64` |
+| [xmake-master.win32.zip](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-master.win32.zip) | 3.8 MiB | `native/win/x64` |
+| [xmake-master.win64.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-master.win64.exe) | 3.9 MiB | `native/win/x64` |
+| [xmake-master.win64.zip](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-master.win64.zip) | 5.9 MiB | `native/win/x64` |
+| [xmake-master.zip](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-master.zip) | 5.9 MiB | `other` |
 | [xmake-v3.1.3.arm64.exe](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-v3.1.3.arm64.exe) | 3.5 MiB | `other` |
 | [xmake-v3.1.3.arm64.sha256](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-v3.1.3.arm64.sha256) | 76 B | `other` |
 | [xmake-v3.1.3.arm64.zip](https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-v3.1.3.arm64.zip) | 5.7 MiB | `other` |
@@ -101,4 +109,4 @@ xmake 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261202.yml` · 2026-12-02T22:18:48Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T03:34:09Z._
