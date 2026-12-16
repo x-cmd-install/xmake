@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,354 · **Forks**: 973 · **Open issues**: 4,123 · **Contributors**: 284
+- **Stars**: 12,355 · **Forks**: 973 · **Open issues**: 4,123 · **Contributors**: 284
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 14 | 7 | 5 | 10 | 49 |
-| last60d | 2026-10-16 | 2 | 43 | 8 | 16 | 13 | 128 |
-| 90d | 2026-09-16 | 2 | 77 | 10 | 28 | 19 | 214 |
-| last180d | 2026-06-18 | 4 | 151 | 11 | 68 | 33 | 528 |
-| 360d | 2025-12-20 | 8 | 322 | 14 | 217 | 58 | 1646 |
-| last720d | 2024-12-25 | 16 | 726 | 18 | 629 | 122 | 3999 |
+| 30d | 2026-11-16 | 1 | 13 | 7 | 5 | 10 | 49 |
+| last60d | 2026-10-17 | 1 | 42 | 7 | 16 | 12 | 128 |
+| 90d | 2026-09-17 | 2 | 75 | 10 | 27 | 18 | 214 |
+| last180d | 2026-06-19 | 4 | 150 | 11 | 68 | 33 | 528 |
+| 360d | 2025-12-21 | 8 | 322 | 14 | 215 | 58 | 1646 |
+| last720d | 2024-12-26 | 16 | 726 | 18 | 628 | 121 | 3996 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for xmake lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:17:07Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T16:06:23Z._
