@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.1.3` (2026-12-02)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-19
 - **Assets in release**: 30
 
 ## Popularity
 
-- **Stars**: 12,366 · **Forks**: 973 · **Open issues**: 4,123 · **Contributors**: 284
+- **Stars**: 12,368 · **Forks**: 972 · **Open issues**: 4,123 · **Contributors**: 284
 
 ## Totals (cumulative)
 
-- **Releases**: 93 · **Merged PRs**: 2075 · **Open PRs**: 22 · **Closed issues**: 3863 · **Open issues**: 260 · **Commits**: 19133
+- **Releases**: 93 · **Merged PRs**: 2076 · **Open PRs**: 21 · **Closed issues**: 3863 · **Open issues**: 260 · **Commits**: 19135
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 13 | 11 | 4 | 9 | 52 |
-| last60d | 2026-10-20 | 1 | 41 | 11 | 14 | 12 | 131 |
-| 90d | 2026-09-20 | 2 | 72 | 14 | 23 | 16 | 217 |
-| last180d | 2026-06-22 | 4 | 150 | 15 | 67 | 31 | 531 |
-| 360d | 2025-12-24 | 8 | 319 | 18 | 211 | 57 | 1649 |
-| last720d | 2024-12-29 | 16 | 726 | 22 | 627 | 121 | 3996 |
+| 30d | 2026-11-20 | 1 | 14 | 10 | 4 | 9 | 34 |
+| last60d | 2026-10-21 | 1 | 41 | 10 | 13 | 12 | 115 |
+| 90d | 2026-09-21 | 2 | 72 | 13 | 22 | 16 | 208 |
+| last180d | 2026-06-23 | 4 | 151 | 14 | 67 | 31 | 517 |
+| 360d | 2025-12-25 | 8 | 320 | 17 | 210 | 57 | 1624 |
+| last720d | 2024-12-30 | 16 | 726 | 21 | 626 | 121 | 3998 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for xmake lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:19:48Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:00:27Z._
