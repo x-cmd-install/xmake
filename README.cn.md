@@ -24,16 +24,6 @@ x install xmake
 | Cpp | 6,122 | 1,259 | 1,289 | 354 |
 | Sh | 5,246 | 631 | 525 | 17 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **4.1 / 10**
-
-评分最低的几项:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/xmake-io/xmake>
@@ -48,22 +38,22 @@ x install xmake
 
 ## 流行度
 
-- **Star**: 12,419 · **Fork**: 978 · **开放 issue**: 4,130 · **贡献者**: 284
+- **Star**: 12,423 · **Fork**: 980 · **开放 issue**: 4,131 · **贡献者**: 284
 
 ## 累计统计
 
-- **发布数**: 93 · **已合并 PR**: 2085 · **开放 PR**: 32 · **已关闭 issue**: 3867 · **开放 issue**: 263 · **提交数**: 19157
+- **发布数**: 93 · **已合并 PR**: 2085 · **开放 PR**: 33 · **已关闭 issue**: 3867 · **开放 issue**: 264 · **提交数**: 19157
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 18 | 20 | 4 | 11 | 45 |
-| last60d | 2026-10-31 | 1 | 41 | 21 | 11 | 16 | 123 |
-| 90d | 2026-10-01 | 2 | 66 | 24 | 20 | 19 | 198 |
-| last180d | 2026-07-03 | 4 | 149 | 25 | 66 | 34 | 520 |
-| 360d | 2026-01-04 | 8 | 325 | 28 | 207 | 61 | 1611 |
-| last720d | 2025-01-09 | 16 | 725 | 32 | 620 | 123 | 3946 |
+| 30d | 2026-12-01 | 1 | 17 | 21 | 4 | 12 | 45 |
+| last60d | 2026-11-01 | 1 | 40 | 22 | 11 | 17 | 123 |
+| 90d | 2026-10-02 | 2 | 65 | 25 | 20 | 20 | 198 |
+| last180d | 2026-07-04 | 4 | 149 | 26 | 66 | 34 | 520 |
+| 360d | 2026-01-05 | 7 | 321 | 29 | 206 | 62 | 1611 |
+| last720d | 2025-01-10 | 16 | 724 | 33 | 618 | 124 | 3937 |
 
 ## Release 资产
 
@@ -109,4 +99,4 @@ xmake 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:25:19Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:28:33Z._

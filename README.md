@@ -24,16 +24,6 @@ Total: **260,526** lines of code across **3636** files in the top 5 languages.
 | Cpp | 6,122 | 1,259 | 1,289 | 354 |
 | Sh | 5,246 | 631 | 525 | 17 |
 
-## OpenSSF Scorecard
-
-Overall score: **4.1 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/xmake-io/xmake>
@@ -48,22 +38,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,419 · **Forks**: 978 · **Open issues**: 4,130 · **Contributors**: 284
+- **Stars**: 12,423 · **Forks**: 980 · **Open issues**: 4,131 · **Contributors**: 284
 
 ## Totals (cumulative)
 
-- **Releases**: 93 · **Merged PRs**: 2085 · **Open PRs**: 32 · **Closed issues**: 3867 · **Open issues**: 263 · **Commits**: 19157
+- **Releases**: 93 · **Merged PRs**: 2085 · **Open PRs**: 33 · **Closed issues**: 3867 · **Open issues**: 264 · **Commits**: 19157
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 18 | 20 | 4 | 11 | 45 |
-| last60d | 2026-10-31 | 1 | 41 | 21 | 11 | 16 | 123 |
-| 90d | 2026-10-01 | 2 | 66 | 24 | 20 | 19 | 198 |
-| last180d | 2026-07-03 | 4 | 149 | 25 | 66 | 34 | 520 |
-| 360d | 2026-01-04 | 8 | 325 | 28 | 207 | 61 | 1611 |
-| last720d | 2025-01-09 | 16 | 725 | 32 | 620 | 123 | 3946 |
+| 30d | 2026-12-01 | 1 | 17 | 21 | 4 | 12 | 45 |
+| last60d | 2026-11-01 | 1 | 40 | 22 | 11 | 17 | 123 |
+| 90d | 2026-10-02 | 2 | 65 | 25 | 20 | 20 | 198 |
+| last180d | 2026-07-04 | 4 | 149 | 26 | 66 | 34 | 520 |
+| 360d | 2026-01-05 | 7 | 321 | 29 | 206 | 62 | 1611 |
+| last720d | 2025-01-10 | 16 | 724 | 33 | 618 | 124 | 3937 |
 
 ## Release assets
 
@@ -109,4 +99,4 @@ Install metadata for xmake lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:25:16Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:28:32Z._
