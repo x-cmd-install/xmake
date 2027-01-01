@@ -14,11 +14,11 @@ x install xmake
 
 ## Code insight
 
-Total: **260,526** lines of code across **3636** files in the top 5 languages.
+Total: **260,527** lines of code across **3636** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Lua | 141,049 | 63,769 | 23,348 | 2509 |
+| Lua | 141,050 | 63,769 | 23,348 | 2509 |
 | C | 54,934 | 27,532 | 15,968 | 464 |
 | CHeader | 40,757 | 15,285 | 7,746 | 292 |
 | Cpp | 6,122 | 1,259 | 1,289 | 354 |
@@ -33,27 +33,27 @@ Total: **260,526** lines of code across **3636** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.1.3` (2026-12-02)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2027-01-01
 - **Assets in release**: 30
 
 ## Popularity
 
-- **Stars**: 12,423 · **Forks**: 980 · **Open issues**: 4,131 · **Contributors**: 284
+- **Stars**: 12,427 · **Forks**: 981 · **Open issues**: 4,132 · **Contributors**: 284
 
 ## Totals (cumulative)
 
-- **Releases**: 93 · **Merged PRs**: 2085 · **Open PRs**: 33 · **Closed issues**: 3867 · **Open issues**: 264 · **Commits**: 19157
+- **Releases**: 93 · **Merged PRs**: 2094 · **Open PRs**: 37 · **Closed issues**: 3868 · **Open issues**: 264 · **Commits**: 19175
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 17 | 21 | 4 | 12 | 45 |
-| last60d | 2026-11-01 | 1 | 40 | 22 | 11 | 17 | 123 |
-| 90d | 2026-10-02 | 2 | 65 | 25 | 20 | 20 | 198 |
-| last180d | 2026-07-04 | 4 | 149 | 26 | 66 | 34 | 520 |
-| 360d | 2026-01-05 | 7 | 321 | 29 | 206 | 62 | 1611 |
-| last720d | 2025-01-10 | 16 | 724 | 33 | 618 | 124 | 3937 |
+| 30d | 2026-12-02 | 1 | 25 | 25 | 4 | 13 | 63 |
+| last60d | 2026-11-02 | 1 | 48 | 26 | 11 | 18 | 141 |
+| 90d | 2026-10-03 | 2 | 74 | 29 | 20 | 21 | 216 |
+| last180d | 2026-07-05 | 4 | 158 | 30 | 66 | 35 | 538 |
+| 360d | 2026-01-06 | 7 | 330 | 33 | 206 | 62 | 1629 |
+| last720d | 2025-01-11 | 16 | 732 | 37 | 616 | 125 | 3945 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for xmake lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:28:32Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T08:02:25Z._
